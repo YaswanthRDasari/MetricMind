@@ -1,12 +1,33 @@
-fastapi>=0.110.0
-uvicorn>=0.27.0
-python-dotenv>=1.0.0
-langchain>=0.1.0
-langgraph>=0.0.26
-langchain-openai>=0.0.8
-sqlalchemy>=2.0.0
-pydantic>=2.6.0
-pydantic-settings>=2.2.0
-mysql-connector-python>=8.3.0
-pandas>=2.2.0
-openai>=1.0.0
+# Core
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+
+# Database
+sqlalchemy==2.0.30
+pymysql==1.1.1
+cryptography==42.0.8
+aiosqlite==0.20.0
+
+# Auth
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.0.1
+
+# LangChain / LangGraph
+langchain==0.2.5
+langgraph==0.1.9
+langchain-openai==0.1.9
+langchain-community==0.2.5
+
+# Pydantic / Settings
+pydantic>=2.7.4
+pydantic-settings>=2.3.1
+python-dotenv==1.0.1
+
+# Utilities
+httpx==0.27.0
+fuzzywuzzy==0.18.0
+python-Levenshtein==0.25.1
+sqlglot==25.6.0
+tenacity==8.3.0
